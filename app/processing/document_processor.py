@@ -255,8 +255,17 @@ STRICT RULES:
             amount_pattern = r'\$[\d,]+(?:\.\d{2})?'
             fields["amounts"] = list(set(re.findall(amount_pattern, text)))[:10]
 
-            party_pattern = r'(?:Plaintiff|Defendant|Petitioner|Respondent|Claimant)[\s=:]+([A-Z][^\n$\.]{2,50})'
-            fields["parties"] = list(set(re.findall(party_pattern, text, re.IGNORECASE)))[:6]
+            party_pattern = r'(?:Plaintiff|Defendant|Petitioner|Respondent|Claimant)[\s=:]+([A-Z][a-zA-Z\s\.]{2,30}?)\s*(?:\n|$|\.|,)'
+            raw_parties = re.findall(party_pattern, text, re.IGNORECASE)
+            noise_words = {'failed', 'seeks', 'filed', 'claims', 'states', 'alleges',
+                           'requests', 'demands', 'to', 'the', 'a', 'an', 'did', 'has'}
+            clean_parties = []
+            for p in raw_parties:
+                p = p.strip()
+                words = p.lower().split()
+                if len(words) >= 1 and words[0] not in noise_words and len(p) > 3:
+                    clean_parties.append(p)
+            fields["parties"] = list(set(clean_parties))[:6]
 
         except Exception as e:
             logger.error(f"Field extraction error: {e}")

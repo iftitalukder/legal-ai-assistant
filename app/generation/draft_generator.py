@@ -30,6 +30,9 @@ STRICT RULES:
 3. If something is unclear or missing, say "Not specified in documents."
 4. Structure the output clearly with sections.
 5. Every key claim must be traceable to the evidence.
+6. Do NOT use any markdown formatting — no **, no *, no ##, no ###. Plain text only.
+7. For DATE in the header, only use a date found in the evidence. If unclear write: DATE: As per source documents.
+8. Generate the COMPLETE draft without truncating.
 {style_section}
 
 EVIDENCE:
@@ -38,7 +41,7 @@ EVIDENCE:
 TASK:
 {query}
 
-Generate a structured case fact summary based strictly on the evidence above."""
+Generate a complete structured case fact summary in plain text based strictly on the evidence above."""
 
         response = self.client.models.generate_content(
             model=self.model,

@@ -12,21 +12,20 @@
   "extraction_method": "direct",
   "structured_fields": {
     "dates": [
-      "March 15, 2024",
       "January 10, 2024",
-      "February 28, 2024"
+      "February 28, 2024",
+      "March 15, 2024"
     ],
     "case_numbers": [
       "PSL-2024"
     ],
     "parties": [
-      "seeks $180,000 in compensatory damages plus legal fees.",
-      "Harrington Global Corp",
-      "Nexus Financial Ltd"
+      "Nexus Financial Ltd",
+      "Harrington Global Corp"
     ],
     "amounts": [
-      "$180,000",
-      "$250,000"
+      "$250,000",
+      "$180,000"
     ]
   }
 }

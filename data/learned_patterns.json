@@ -17,5 +17,38 @@
     "original_length": 386,
     "edited_length": 440,
     "diff_size": 898
+  },
+  {
+    "timestamp": "2026-05-15T15:53:53.987286",
+    "summary": "Operator improved draft structure and terminology.",
+    "patterns": [
+      {
+        "type": "structure",
+        "description": "Adopt a formal legal memorandum format",
+        "example": "INTERNAL MEMORANDUM \u2014 CONFIDENTIAL"
+      },
+      {
+        "type": "structure",
+        "description": "Add a formal memo header with recipient and subject details",
+        "example": "TO: Supervising Partner RE: PSL-2"
+      }
+    ],
+    "original_length": 116,
+    "edited_length": 558,
+    "diff_size": 747
+  },
+  {
+    "timestamp": "2026-05-15T15:54:00.432712",
+    "summary": "Operator improved draft structure and terminology.",
+    "patterns": [
+      {
+        "type": "structure",
+        "description": "Use formal memo header and structured sections",
+        "example": "LEGAL NOTICE SUMMARY \u2014 CONFIDENTIAL, TO: Reviewing Attorney, RE: HW-2024-015 \u2014 Rental Agreement Dispute,"
+      }
+    ],
+    "original_length": 113,
+    "edited_length": 532,
+    "diff_size": 715
   }
 ]
