@@ -248,3 +248,18 @@ structure — demonstrating real learning from operator edits.
 - Docker setup would simplify deployment across environments
 - Unit and integration tests would improve reliability guarantees
 - Multi-page document chunking could be improved with semantic boundary detection
+
+Screenshot showing the UI and output we get...
+<img width="1920" height="1080" alt="first" src="https://github.com/user-attachments/assets/15a7c28d-9353-492c-aba5-5836420146ee" />
+
+
+<img width="1920" height="1080" alt="result1" src="https://github.com/user-attachments/assets/017323f2-a185-4eb3-b867-e56ca30bc84b" />
+
+<img width="1920" height="1080" alt="result2" src="https://github.com/user-attachments/assets/633464b1-2422-4872-b985-54aaf40378ce" />
+
+
+
+
+
+
+
