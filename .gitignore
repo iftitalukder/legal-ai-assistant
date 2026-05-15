@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+data/vectordb/
+google_vision_key.json
+*.json.bak

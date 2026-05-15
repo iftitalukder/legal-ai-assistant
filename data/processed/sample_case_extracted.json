@@ -1,0 +1,28 @@
+{
+  "filename": "sample_case.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "CASE SUMMARY - Pearson Specter Litt\nCase No: PSL-2024-0042\nDate: March 15, 2024\nParties:\n- Plaintiff: Harrington Global Corp\n- Defendant: Nexus Financial Ltd\nFacts:\nOn January 10, 2024, Harrington Global Corp entered into a contract\nwith Nexus Financial Ltd for consulting services valued at $250,000.\nNexus failed to deliver the agreed milestones by February 28, 2024.\nHarrington suffered damages estimated at $180,000.\nRelief Sought:\nPlaintiff seeks $180,000 in compensatory damages plus legal fees.",
+      "method": "direct",
+      "char_count": 501
+    }
+  ],
+  "full_text": "CASE SUMMARY - Pearson Specter Litt\nCase No: PSL-2024-0042\nDate: March 15, 2024\nParties:\n- Plaintiff: Harrington Global Corp\n- Defendant: Nexus Financial Ltd\nFacts:\nOn January 10, 2024, Harrington Global Corp entered into a contract\nwith Nexus Financial Ltd for consulting services valued at $250,000.\nNexus failed to deliver the agreed milestones by February 28, 2024.\nHarrington suffered damages estimated at $180,000.\nRelief Sought:\nPlaintiff seeks $180,000 in compensatory damages plus legal fees.",
+  "extraction_method": "mixed",
+  "structured_fields": {
+    "dates": [
+      "March 15, 2024",
+      "January 10, 2024",
+      "February 28, 2024"
+    ],
+    "case_numbers": [
+      "PSL-2024"
+    ],
+    "parties": [],
+    "amounts": [
+      "$250,000",
+      "$180,000"
+    ]
+  }
+}

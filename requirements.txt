@@ -1,0 +1,10 @@
+pymupdf
+pytesseract
+pillow
+chromadb
+sentence-transformers
+google-generativeai
+fastapi
+uvicorn
+python-dotenv
+python-multipart
