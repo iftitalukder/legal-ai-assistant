@@ -1,0 +1,28 @@
+{
+  "filename": "handwritten_legal.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "HANDWRITTEN LEGAL NOTICE\nDate: 4th April 2024\nCase No HW-2024-009.\nFrom: Attorney Sarah.Mills\nTo Presiding Judge, Civil Court\nRe: Claim by David Okafor (Plaintiff\nagainst Zenith Realty Group (Defendant)\nFacts\nOn Feb 12 2024 Plaintiff signed lease agreement\nwith. Defendant valued at $75,000 per annum\nDefendant failed to hand over property by\nMarch 1, 2024 causing damages of $30,000\nRelief Sought\nPlaintiff claims $30,000 compensation\nplus all associated legal costs\nSigned S Mills (Attorney)\nDate Signed: April 4, 2024",
+      "method": "google_vision",
+      "char_count": 520
+    }
+  ],
+  "full_text": "HANDWRITTEN LEGAL NOTICE\nDate: 4th April 2024\nCase No HW-2024-009.\nFrom: Attorney Sarah.Mills\nTo Presiding Judge, Civil Court\nRe: Claim by David Okafor (Plaintiff\nagainst Zenith Realty Group (Defendant)\nFacts\nOn Feb 12 2024 Plaintiff signed lease agreement\nwith. Defendant valued at $75,000 per annum\nDefendant failed to hand over property by\nMarch 1, 2024 causing damages of $30,000\nRelief Sought\nPlaintiff claims $30,000 compensation\nplus all associated legal costs\nSigned S Mills (Attorney)\nDate Signed: April 4, 2024",
+  "extraction_method": "google_vision",
+  "structured_fields": {
+    "dates": [
+      "April 4, 2024",
+      "March 1, 2024",
+      "Feb 12 2024"
+    ],
+    "case_numbers": [
+      "Case No HW-2024-009"
+    ],
+    "parties": [],
+    "amounts": [
+      "$75,000",
+      "$30,000"
+    ]
+  }
+}

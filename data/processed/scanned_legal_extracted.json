@@ -1,0 +1,19 @@
+{
+  "filename": "scanned_legal.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Multiple Choices\nThe document name you requested (/WAI/WCAG21/Techniques/\npdf/img/table-word.pdf) could not be found on this server.\nHowever, we found documents with names similar to the one you\nrequested.\nAvailable documents:\n•  /WAI/WCAG21/Techniques/pdf/img/table-word.jpg\n(common basename)",
+      "method": "direct",
+      "char_count": 293
+    }
+  ],
+  "full_text": "Multiple Choices\nThe document name you requested (/WAI/WCAG21/Techniques/\npdf/img/table-word.pdf) could not be found on this server.\nHowever, we found documents with names similar to the one you\nrequested.\nAvailable documents:\n•  /WAI/WCAG21/Techniques/pdf/img/table-word.jpg\n(common basename)",
+  "extraction_method": "direct",
+  "structured_fields": {
+    "dates": [],
+    "case_numbers": [],
+    "parties": [],
+    "amounts": []
+  }
+}

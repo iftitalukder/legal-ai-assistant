@@ -1,0 +1,32 @@
+{
+  "filename": "doc-normal.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Legal Notice\nDate: May 10, 2029\nCase No: HW-3024-015\nPlaintiff = Abu bakars\nFacts:\nON March 5, 2029 Ahmed Rohman Signed\nRental\nAgreement with\nskyline Properties\nFor $1,200/month. Defendant failed\nprovide keys by\nkeys by March 15, 2029,\nRelief: Plaintiff\nseeks $5,000\nCompensation: legal Fees.\nAby bakar\nto\n01-01\nL\n26",
+      "method": "google_vision",
+      "char_count": 316
+    }
+  ],
+  "full_text": "Legal Notice\nDate: May 10, 2029\nCase No: HW-3024-015\nPlaintiff = Abu bakars\nFacts:\nON March 5, 2029 Ahmed Rohman Signed\nRental\nAgreement with\nskyline Properties\nFor $1,200/month. Defendant failed\nprovide keys by\nkeys by March 15, 2029,\nRelief: Plaintiff\nseeks $5,000\nCompensation: legal Fees.\nAby bakar\nto\n01-01\nL\n26",
+  "extraction_method": "google_vision",
+  "structured_fields": {
+    "dates": [
+      "March 5, 2029",
+      "May 10, 2029",
+      "March 15, 2029"
+    ],
+    "case_numbers": [
+      "HW-3024"
+    ],
+    "parties": [
+      "failed",
+      "seeks ",
+      "Abu bakars"
+    ],
+    "amounts": [
+      "$1,200",
+      "$5,000"
+    ]
+  }
+}

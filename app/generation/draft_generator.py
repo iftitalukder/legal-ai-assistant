@@ -45,7 +45,6 @@ Generate a structured case fact summary based strictly on the evidence above."""
             contents=prompt,
             config=types.GenerateContentConfig(
                 temperature=0.2,
-                max_output_tokens=2048,
             )
         )
 

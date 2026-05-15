@@ -1,45 +1,21 @@
 [
   {
-    "timestamp": "2026-05-15T12:14:28.413645",
-    "summary": "The legal operator transformed a basic AI-generated summary into a formal, structured, and legally precise internal memorandum by applying specific formatting, terminology, and organizational conventions.",
+    "timestamp": "2026-05-15T12:51:14.021604",
+    "summary": "Operator improved draft structure and terminology.",
     "patterns": [
       {
         "type": "structure",
-        "description": "Transform generic titles into a formal legal memorandum header, including recipient, subject, and confidentiality status.",
-        "example": "INTERNAL MEMORANDUM - CONFIDENTIAL\nTO: Supervising Partner\nRE: Case PSL-2024-0042"
+        "description": "Use formal memo header with TO/RE lines",
+        "example": "INTERNAL MEMORANDUM - CONFIDENTIAL"
       },
       {
         "type": "structure",
-        "description": "Use all-caps, unbolded section headings followed by a colon for clarity and formality.",
-        "example": "SUMMARY OF FACTS:"
-      },
-      {
-        "type": "structure",
-        "description": "Avoid bullet points for factual summaries; present information in concise, flowing prose.",
-        "example": "Harrington Global Corp executed a consulting services agreement with Nexus Financial Ltd on January 10, 2024 for $250,000."
-      },
-      {
-        "type": "structure",
-        "description": "Include a dedicated 'CONTEXT' section for case identifiers or other relevant background information.",
-        "example": "CONTEXT:\nCase PSL-2024-0042"
-      },
-      {
-        "type": "content",
-        "description": "Employ precise legal terminology over more colloquial or general phrasing.",
-        "example": "executed a consulting services agreement"
-      },
-      {
-        "type": "content",
-        "description": "Refer to parties by their full names initially, then by their legal role (Plaintiff/Defendant) for subsequent mentions within a section to maintain formality and conciseness.",
-        "example": "Harrington Global Corp executed... Nexus Financial Ltd... Defendant failed..."
-      },
-      {
-        "type": "content",
-        "description": "Use specific headings that accurately reflect the content, such as 'DAMAGES CLAIMED' instead of generic terms like 'Relief Sought'.",
-        "example": "DAMAGES CLAIMED:"
+        "description": "Replace bullet points with flowing prose",
+        "example": "Harrington Global Corp executed a consulting services agreement"
       }
     ],
     "original_length": 386,
-    "edited_length": 440
+    "edited_length": 440,
+    "diff_size": 898
   }
 ]

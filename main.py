@@ -1,4 +1,6 @@
 from fastapi import FastAPI, UploadFile, File, HTTPException
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel
 import shutil
@@ -15,6 +17,9 @@ app = FastAPI(
     description="Ingest legal documents, extract structured data, generate grounded drafts, and improve from operator edits.",
     version="1.0.0"
 )
+
+# Serve static files
+app.mount("/static", StaticFiles(directory="static"), name="static")
 
 # Initialize components
 processor = DocumentProcessor()
@@ -43,18 +48,7 @@ class EditFeedback(BaseModel):
 
 @app.get("/")
 def root():
-    return {
-        "service": "Legal AI Assistant",
-        "firm": "Pearson Specter Litt",
-        "status": "running",
-        "endpoints": [
-            "POST /upload — upload a PDF",
-            "POST /draft — generate a grounded draft",
-            "POST /edit — submit operator edit to improve future drafts",
-            "GET  /patterns — view learned patterns",
-            "GET  /health — health check"
-        ]
-    }
+    return FileResponse("static/index.html")
 
 @app.get("/health")
 def health():
@@ -138,11 +132,12 @@ def submit_edit(feedback: EditFeedback):
         "patterns": result["patterns"]
     }
 
-@app.get("/patterns")
-def get_patterns():
-    """View all learned patterns from operator edits."""
-    hints = learner.get_style_hints(max_hints=20)
+
+
+@app.get("/edit-history")
+def get_edit_history():
+    """View all past operator edit sessions."""
     return {
-        "total_edit_sessions": len(learner.patterns),
-        "style_hints": hints
+        "total_sessions": len(learner.patterns),
+        "sessions": learner.get_edit_history()
     }
